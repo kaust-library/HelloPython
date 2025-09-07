@@ -4,6 +4,12 @@ __generated_with = "0.14.17"
 app = marimo.App(width="medium")
 
 
+@app.cell
+def _():
+    import marimo as mo
+    return (mo,)
+
+
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(
@@ -26,7 +32,7 @@ def _(mo):
 
     ## UV
 
-    UV is new Python tool for [package and project management](https://docs.astral.sh/uv/). It replaces several other tools: A single tool to replace pip, pip-tools, pipx, poetry, pyenv, twine, virtualenv, and more. 
+    UV is new Python tool for [package and project management](https://docs.astral.sh/uv/). It replaces several other tools: A single tool to replace pip, pip-tools, pipx, poetry, pyenv, twine, virtualenv, and more.
     """
     )
     return
@@ -34,8 +40,13 @@ def _(mo):
 
 @app.cell
 def _():
-    import marimo as mo
-    return (mo,)
+    import this
+    return
+
+
+@app.cell
+def _():
+    return
 
 
 if __name__ == "__main__":
